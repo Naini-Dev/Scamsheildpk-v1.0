@@ -1,0 +1,92 @@
+[
+  {
+    "message": "Send your OTP immediately",
+    "language": "English",
+    "expected_class": "medium"
+  },
+  {
+    "message": "Apka inaam jeet gaya hai OTP bhejein",
+    "language": "Roman Urdu",
+    "expected_class": "high"
+  },
+  {
+    "message": "آپ کا اکاؤنٹ بلاک ہو جائے گا",
+    "language": "Urdu",
+    "expected_class": "medium"
+  },
+  {
+    "message": "Claim your lottery prize now",
+    "language": "English",
+    "expected_class": "medium"
+  },
+  {
+    "message": "Your account is suspended, send your password",
+    "language": "English",
+    "expected_class": "high"
+  },
+  {
+    "message": "Your order has been delivered successfully",
+    "language": "English",
+    "expected_class": "low"
+  },
+  {
+    "message": "Meeting scheduled for tomorrow at 10 AM",
+    "language": "English",
+    "expected_class": "low"
+  },
+  {
+    "message": "Please send me the assignment",
+    "language": "English",
+    "expected_class": "low"
+  },
+  {
+    "message": "Urgent: Your account is blocked",
+    "language": "English",
+    "expected_class": "medium"
+  },
+  {
+    "message": "Mubarak ho! Aapka prize approve ho gaya hai. Apna OTP bhejein",
+    "language": "Roman Urdu",
+    "expected_class": "high"
+  },
+  {
+    "message": "Congratulations, visit http://192.0.2.1 to claim your prize",
+    "language": "English",
+    "expected_class": "high"
+  },
+  {
+    "message": "براہ کرم اپنا پاس ورڈ بھیجیں",
+    "language": "Urdu",
+    "expected_class": "medium"
+  },
+  {
+    "message": "آپ کا اکاؤنٹ بلاک ہو جائے گا۔ اپنا پاس ورڈ بھیجیں۔",
+    "language": "Urdu",
+    "expected_class": "high"
+  },
+  {
+    "message": "Apka account block ho gaya hai. Inaam jeet gaya hai. OTP bhejein.",
+    "language": "Roman Urdu",
+    "expected_class": "high"
+  },
+  {
+    "message": "Kabhi kabhi class cancel ho jati hai",
+    "language": "Roman Urdu",
+    "expected_class": "low"
+  },
+  {
+    "message": "کل صبح نو بجے یونیورسٹی میں کلاس ہوگی",
+    "language": "Urdu",
+    "expected_class": "low"
+  },
+  {
+    "message": "Please call me on 0300-1234567 regarding notes",
+    "language": "English",
+    "expected_class": "low"
+  },
+  {
+    "message": "Visit http://192.0.2.1 to verify details",
+    "language": "English",
+    "expected_class": "medium"
+  }
+]

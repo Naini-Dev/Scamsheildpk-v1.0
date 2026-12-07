@@ -1,0 +1,83 @@
+{
+  "sensitive_information": {
+    "weight": 35,
+    "description": "Requests sensitive authentication information (OTP, PIN, or password)",
+    "patterns": [
+      "share your otp",
+      "send your otp",
+      "send otp",
+      "provide your otp",
+      "provide your password",
+      "send your password",
+      "share your password",
+      "send your pin",
+      "share your pin",
+      "otp bhejein",
+      "otp send karein",
+      "otp share karein",
+      "apna otp",
+      "password bhejein",
+      "pin bhejein",
+      "اپنا او ٹی پی بھیجیں",
+      "او ٹی پی بھیجیں",
+      "اپنا پاس ورڈ بھیجیں",
+      "پاس ورڈ بھیجیں",
+      "پن بھیجیں"
+    ]
+  },
+  "account_threat": {
+    "weight": 25,
+    "description": "Uses account suspension, blocking, or security threats",
+    "patterns": [
+      "account blocked",
+      "account is blocked",
+      "account suspended",
+      "account is suspended",
+      "account will be closed",
+      "account block ho gaya",
+      "account band ho jayega",
+      "account block kar diya",
+      "اکاؤنٹ بند ہو جائے گا",
+      "اکاؤنٹ بلاک",
+      "اکاؤنٹ معطل"
+    ]
+  },
+  "financial_prize": {
+    "weight": 25,
+    "description": "Uses unexpected financial rewards, prizes, or lottery claims",
+    "patterns": [
+      "you have won",
+      "claim your prize",
+      "claim your lottery",
+      "lottery winner",
+      "lottery prize",
+      "cash reward",
+      "inaam jeet liya",
+      "inaam jeet gaya",
+      "inaam approve",
+      "inaam hasil karein",
+      "mubarak ho",
+      "آپ انعام جیت گئے",
+      "مبارک ہو انعام",
+      "لاٹری جیت گئے"
+    ]
+  },
+  "urgency": {
+    "weight": 15,
+    "description": "Creates artificial urgency or pressure to act immediately",
+    "patterns": [
+      "urgent",
+      "immediately",
+      "within 24 hours",
+      "act now",
+      "right now",
+      "foran",
+      "abhi",
+      "jaldi karein",
+      "turant",
+      "فورا",
+      "ابھی",
+      "جلدی کریں"
+    ]
+  }
+}
